@@ -46,8 +46,11 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 | Brave Browser | `1.100.59` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
+| Uncompressed size (per arch) | `amd64: 466.1 MB, arm64: 1184.6 MB` |
+| Last verified build (UTC) | `2026-11-28` |
+| GHCR mirror | `ghcr.io/dgcosenza/brave@sha256:a752cc5ec4e1154b9eaaa944694d3957192587adf111726dc57b9d6724088f3f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
