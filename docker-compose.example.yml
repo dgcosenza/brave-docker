@@ -1,0 +1,27 @@
+services:
+  brave:
+    image: dgcosenza/brave:latest
+    container_name: brave
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "Brave Browser"
+      CUSTOM_USER: "admin"
+      PASSWORD_FILE: "/run/secrets/brave_password"
+    secrets:
+      - brave_password
+    volumes:
+      - brave_config:/config
+secrets:
+  brave_password:
+    file: ./secrets/brave_password.txt
+volumes:
+  brave_config:
