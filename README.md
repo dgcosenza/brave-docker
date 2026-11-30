@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/brave-docker?logo=github)](https://github.com/dgcosenza/brave-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/brave?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/brave)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/brave/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/brave)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/brave-docker/pkgs/container/brave)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/brave-docker/pkgs/container/brave)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/brave-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-MPL--2.0-green?logo=opensourceinitiative&logoColor=white)](https://github.com/brave/brave-browser/blob/master/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/brave-docker?logo=github)](https://github.com/dgcosenza/brave-docker/issues)
@@ -33,6 +33,7 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 
 - **Docker Hub:** [`dgcosenza/brave`](https://hub.docker.com/r/dgcosenza/brave)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/brave`](https://github.com/dgcosenza/brave-docker/pkgs/container/brave) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/brave`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/brave-docker`](https://github.com/dgcosenza/brave-docker)
 
 ## Overview
@@ -51,6 +52,7 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 | Last verified build (UTC) | `2026-11-29` |
 | Published multi-arch digest | `dgcosenza/brave@sha256:8805656dc4d9f3cab10c9c4bf8a72951c36b4c9656aa43e763c686c25e1cd10c` |
 | GHCR mirror | `ghcr.io/dgcosenza/brave@sha256:8805656dc4d9f3cab10c9c4bf8a72951c36b4c9656aa43e763c686c25e1cd10c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/brave@sha256:8805656dc4d9f3cab10c9c4bf8a72951c36b4c9656aa43e763c686c25e1cd10c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->
@@ -173,7 +175,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/brave:local .
 
 ## Update Policy
 
-[`.github/workflows/daily.yml`](https://github.com/dgcosenza/brave-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:41 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub and GHCR (plus optional Quay.io, GitLab, Codeberg, and Amazon ECR Public mirrors when configured), creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
+[`.github/workflows/daily.yml`](https://github.com/dgcosenza/brave-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:41 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub, GHCR, and GitLab Container Registry, creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
 
 ## Design Decisions
 
