@@ -33,7 +33,7 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 
 - **Docker Hub:** [`dgcosenza/brave`](https://hub.docker.com/r/dgcosenza/brave)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/brave`](https://github.com/dgcosenza/brave-docker/pkgs/container/brave) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/brave`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/brave`](https://gitlab.com/dgcosenza/containers/container_registry/13089867) (identical signed digest)
 - **Source Repository:** [`dgcosenza/brave-docker`](https://github.com/dgcosenza/brave-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/brave`), **GHCR** (`ghcr.io/dgcosenza/brave`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/brave`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -156,6 +158,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/brave-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/brave:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/brave:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/brave:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/brave:latest --owner dgcosenza
 ```
