@@ -5,6 +5,17 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [1.100.62] — 2026-12-03
+
+### Automated Daily Build
+- Verified components: Brave Browser `1.100.62`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- CVEs resolved since previous scan: `CVE-2026-36849`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/brave@sha256:7c5995707b776873dc7dde193452ad5df20b2d77658d41b219547f9b81d3dd2d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [1.100.59] — 2026-12-02
 
 ### Automated Daily Build
