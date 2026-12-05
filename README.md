@@ -49,12 +49,12 @@ A hardened multi-arch **Brave Browser** browser-accessible Web Desktop container
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 468.7 MB, arm64: 1192.8 MB` |
-| Last verified build (UTC) | `2026-12-04` |
-| Published multi-arch digest | `dgcosenza/brave@sha256:75e0866780c0aec7d64b629da8d0f4314dafecbacb78328dc82a36c82d139392` |
-| GHCR mirror | `ghcr.io/dgcosenza/brave@sha256:75e0866780c0aec7d64b629da8d0f4314dafecbacb78328dc82a36c82d139392` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/brave@sha256:75e0866780c0aec7d64b629da8d0f4314dafecbacb78328dc82a36c82d139392` |
+| Last verified build (UTC) | `2026-12-05` |
+| Published multi-arch digest | `dgcosenza/brave@sha256:2f65aa577fa9ff07780c312f7ccf67ae5d11f257a85d7d81aee64ae12e8473dd` |
+| GHCR mirror | `ghcr.io/dgcosenza/brave@sha256:2f65aa577fa9ff07780c312f7ccf67ae5d11f257a85d7d81aee64ae12e8473dd` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/brave@sha256:2f65aa577fa9ff07780c312f7ccf67ae5d11f257a85d7d81aee64ae12e8473dd` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (45 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
