@@ -3,30 +3,30 @@
   "upstream_name": "brave/brave-browser",
   "upstream_license": "MPL-2.0",
   "packaging_license": "MIT",
-  "upstream_version": "1.101.66",
+  "upstream_version": "1.101.67",
   "upstream_commit": "",
-  "changelog_version": "1.101.66",
+  "changelog_version": "1.101.67",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "474.5",
-    "arm64": "1217.3"
+    "amd64": "465.2",
+    "arm64": "1180.2"
   },
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Brave Browser": "1.101.66",
+    "Brave Browser": "1.101.67",
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
   "debian_version": "13.8",
-  "build_date": "2026-12-18",
-  "built_at_utc": "2026-12-18T11:45:58Z",
-  "image_digest": "dgcosenza/brave@sha256:db75e97eb3e232104ecbaa0e55d2b9d2df98b8542bf810faa9da67cdd8e23e5e",
-  "ghcr_digest": "ghcr.io/dgcosenza/brave@sha256:db75e97eb3e232104ecbaa0e55d2b9d2df98b8542bf810faa9da67cdd8e23e5e",
+  "build_date": "2026-12-19",
+  "built_at_utc": "2026-12-19T11:06:16Z",
+  "image_digest": "dgcosenza/brave@sha256:20347e59568fb0e1eac9508f5314c6e08268b039b1fe60d2354a5dabd380a952",
+  "ghcr_digest": "ghcr.io/dgcosenza/brave@sha256:20347e59568fb0e1eac9508f5314c6e08268b039b1fe60d2354a5dabd380a952",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
@@ -47,6 +47,8 @@
     "CVE-2026-137717",
     "CVE-2026-137992",
     "CVE-2026-15308",
+    "CVE-2026-154739",
+    "CVE-2026-154740",
     "CVE-2026-16742",
     "CVE-2026-19445",
     "CVE-2026-19553",
