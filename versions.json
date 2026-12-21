@@ -21,12 +21,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T11:12:02Z",
-  "image_digest": "dgcosenza/brave@sha256:1035d61c46cbd45ede2cda67e58960fabfc062129960988ce597b66cd514d64a",
-  "ghcr_digest": "ghcr.io/dgcosenza/brave@sha256:1035d61c46cbd45ede2cda67e58960fabfc062129960988ce597b66cd514d64a",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T13:33:25Z",
+  "image_digest": "dgcosenza/brave@sha256:110912237d6ffafcf04b5d8125ebd122bac0e963feef2806b566520ae6e2440b",
+  "ghcr_digest": "ghcr.io/dgcosenza/brave@sha256:110912237d6ffafcf04b5d8125ebd122bac0e963feef2806b566520ae6e2440b",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
