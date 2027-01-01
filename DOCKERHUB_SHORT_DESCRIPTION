@@ -1,1 +1,1 @@
-Hardened multi-arch Brave Browser Linux Web Desktop on Debian 13 (noVNC, signed, 0 fixable CVEs).
+Isolated Brave browser in a container via noVNC web desktop. Hardened Debian 13, 0 fixable CVEs.
